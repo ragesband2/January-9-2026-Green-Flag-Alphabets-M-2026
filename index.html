@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Flag Alphabets: M 2026</title>
+    <style>
+        :root {
+            --primary-color: #4CAF50;
+            --secondary-color: #8BC34A;
+            --accent-color: #FFC107;
+            --text-color: #333;
+            --bg-color: #f5f5f5;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+        
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        
+        .word-item {
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--primary-color);
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+        
+        .word-item:hover {
+            background-color: var(--secondary-color);
+            color: white;
+            transform: scale(1.05);
+        }
+        
+        .image-container {
+            width: 100px;
+            height: 100px;
+            overflow: hidden;
+            border-radius: 50%;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .image-item {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+        }
+        
+        .image-container:hover .image-item {
+            filter: hue-rotate(180deg) saturate(150%);
+            transform: scale(1.1);
+            box-shadow: 0 0 20px 5px var(--accent-color);
+        }
+        
+        .voice-toggle {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+            gap: 20px;
+        }
+        
+        .voice-btn {
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-2px);
+        }
+        
+        .voice-btn.active {
+            background-color: var(--accent-color);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 10px;
+        }
+        
+        @keyframes glow {
+            0% {
+                box-shadow: 0 0 5px var(--accent-color);
+            }
+            50% {
+                box-shadow: 0 0 20px 10px var(--accent-color);
+            }
+            100% {
+                box-shadow: 0 0 5px var(--accent-color);
+            }
+        }
+        
+        .glow-effect {
+            animation: glow 2s infinite;
+        }
+        
+        @media (max-width: 768px) {
+            .table-container {
+                font-size: 0.9rem;
+            }
+            
+            th, td {
+                padding: 10px 5px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Green Flag Alphabets: M 2026</h1>
+        <p>Mga salita na nagsisimula sa letra M</p>
+    </header>
+    
+    <div class="container">
+        <div class="voice-toggle">
+            <button id="maleVoice" class="voice-btn">Lalaking Boses</button>
+            <button id="femaleVoice" class="voice-btn">Babae na Boses</button>
+        </div>
+        
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bilang</th>
+                        <th>Salita</th>
+                        <th>Larawan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><span class="word-item" data-text="Mahal ko sila">Mahal ko sila</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mahalkosila/200/200.jpg" alt="Mahal ko sila" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><span class="word-item" data-text="Move on vs. move on">Move on vs. move on</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/moveonvsmoveon/200/200.jpg" alt="Move on vs. move on" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><span class="word-item" data-text="Move on vs. hindi makamove on">Move on vs. hindi makamove on</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/moveonvshindi/200/200.jpg" alt="Move on vs. hindi makamove on" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><span class="word-item" data-text="May iba pa naman diyan e">May iba pa naman diyan e</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mayibapamandiyan/200/200.jpg" alt="May iba pa naman diyan e" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td><span class="word-item" data-text="Mapurol 50/50 may mas better pa kay ex">Mapurol 50/50 may mas better pa kay ex</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mapurol5050/200/200.jpg" alt="Mapurol 50/50" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td><span class="word-item" data-text="May commitment">May commitment</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/maycommitment/200/200.jpg" alt="May commitment" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td><span class="word-item" data-text="Mambabae">Mambabae</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mambabae/200/200.jpg" alt="Mambabae" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td><span class="word-item" data-text="Matuto mangalahati, matuto mangalunya">Matuto mangalahati, matuto mangalunya</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/matutomangalahati/200/200.jpg" alt="Matuto mangalahati" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td><span class="word-item" data-text="Mangalahati ako wasak puso ni ex">Mangalahati ako wasak puso ni ex</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mangalahatiako/200/200.jpg" alt="Mangalahati ako" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td><span class="word-item" data-text="Marami pa naman diyan e">Marami pa naman diyan e</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/maramipamandiyan/200/200.jpg" alt="Marami pa naman diyan e" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td><span class="word-item" data-text="Maraming kaibigang mga jowa">Maraming kaibigang mga jowa</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/maramingkaibigan/200/200.jpg" alt="Maraming kaibigang mga jowa" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td><span class="word-item" data-text="Maraming karelasyon">Maraming karelasyon</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/maramingkarelasyon/200/200.jpg" alt="Maraming karelasyon" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td><span class="word-item" data-text="Maraming kabit">Maraming kabit</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/maramingkabit/200/200.jpg" alt="Maraming kabit" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td><span class="word-item" data-text="Maraming girlfriends">Maraming girlfriends</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/maraminggirlfriends/200/200.jpg" alt="Maraming girlfriends" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td><span class="word-item" data-text="Marami masaya walang talo">Marami masaya walang talo</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/maramimasaya/200/200.jpg" alt="Marami masaya walang talo" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td><span class="word-item" data-text="Mangalahati pero hindi ako tanga">Mangalahati pero hindi ako tanga</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mangalatiperohindi/200/200.jpg" alt="Mangalahati pero hindi ako tanga" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td><span class="word-item" data-text="Mahal ko si concubinage">Mahal ko si concubinage</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mahalkosiconcubinage/200/200.jpg" alt="Mahal ko si concubinage" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td><span class="word-item" data-text="Masaya move on bago vs. ex">Masaya move on bago vs. ex</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/masayamoveonbago/200/200.jpg" alt="Masaya move on bago vs. ex" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td><span class="word-item" data-text="May sikretong nabubunyag lahat sila akin">May sikretong nabubunyag lahat sila akin</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/maysikreto/200/200.jpg" alt="May sikretong nabubunyag" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td><span class="word-item" data-text="Mistress">Mistress</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mistress/200/200.jpg" alt="Mistress" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td><span class="word-item" data-text="Maganda sila">Maganda sila</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/magandasiila/200/200.jpg" alt="Maganda sila" class="image-item"></div></td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td><span class="word-item" data-text="May share">May share</span></td>
+                        <td><div class="image-container glow-effect"><img src="https://picsum.photos/seed/mayshare/200/200.jpg" alt="May share" class="image-item"></div></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2026 Green Flag Alphabets. Lahat ng karapatan ay nakalaan.</p>
+    </footer>
+    
+    <script>
+        // Voice settings
+        let selectedVoice = null;
+        let voices = [];
+        let isMaleVoice = true;
+        
+        // Get available voices
+        function loadVoices() {
+            voices = window.speechSynthesis.getVoices();
+            
+            // Set default voices
+            if (voices.length > 0) {
+                // Try to find Filipino/Tagalog voices first
+                const tagalogVoices = voices.filter(voice => voice.lang.includes('tl') || voice.lang.includes('fil'));
+                
+                if (tagalogVoices.length > 0) {
+                    // Find male and female Tagalog voices
+                    const maleTagalog = tagalogVoices.find(voice => voice.name.toLowerCase().includes('male'));
+                    const femaleTagalog = tagalogVoices.find(voice => voice.name.toLowerCase().includes('female'));
+                    
+                    if (maleTagalog) selectedVoice = maleTagalog;
+                    else if (femaleTagalog) selectedVoice = femaleTagalog;
+                    else selectedVoice = tagalogVoices[0];
+                } else {
+                    // If no Tagalog voices, use English voices
+                    const maleEnglish = voices.find(voice => voice.name.toLowerCase().includes('male'));
+                    const femaleEnglish = voices.find(voice => voice.name.toLowerCase().includes('female'));
+                    
+                    if (isMaleVoice && maleEnglish) selectedVoice = maleEnglish;
+                    else if (!isMaleVoice && femaleEnglish) selectedVoice = femaleEnglish;
+                    else selectedVoice = voices[0];
+                }
+            }
+        }
+        
+        // Initialize voices
+        if (window.speechSynthesis.onvoiceschanged !== undefined) {
+            window.speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        
+        // Load voices immediately if available
+        loadVoices();
+        
+        // Voice toggle buttons
+        document.getElementById('maleVoice').addEventListener('click', function() {
+            isMaleVoice = true;
+            this.classList.add('active');
+            document.getElementById('femaleVoice').classList.remove('active');
+            loadVoices();
+        });
+        
+        document.getElementById('femaleVoice').addEventListener('click', function() {
+            isMaleVoice = false;
+            this.classList.add('active');
+            document.getElementById('maleVoice').classList.remove('active');
+            loadVoices();
+        });
+        
+        // Set default active button
+        document.getElementById('maleVoice').classList.add('active');
+        
+        // Speak text when word is clicked
+        document.querySelectorAll('.word-item').forEach(item => {
+            item.addEventListener('click', function() {
+                const text = this.getAttribute('data-text');
+                
+                // Cancel any ongoing speech
+                window.speechSynthesis.cancel();
+                
+                // Create a new speech utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set the voice
+                if (selectedVoice) {
+                    utterance.voice = selectedVoice;
+                }
+                
+                // Set language to Tagalog if available
+                utterance.lang = 'tl-PH';
+                
+                // Adjust speech parameters for better Tagalog pronunciation
+                utterance.rate = 0.9;
+                utterance.pitch = 1.0;
+                utterance.volume = 1.0;
+                
+                // Speak the text
+                window.speechSynthesis.speak(utterance);
+                
+                // Visual feedback
+                this.style.backgroundColor = '#FFC107';
+                setTimeout(() => {
+                    this.style.backgroundColor = '';
+                }, 1000);
+            });
+        });
+        
+        // Add image color changing effect
+        document.querySelectorAll('.image-item').forEach(img => {
+            let hue = 0;
+            let direction = 1;
+            
+            setInterval(() => {
+                hue += direction * 5;
+                if (hue >= 180 || hue <= 0) {
+                    direction *= -1;
+                }
+                
+                img.style.filter = `hue-rotate(${hue}deg) saturate(${100 + hue/2}%)`;
+            }, 100);
+        });
+    </script>
+</body>
+</html>
